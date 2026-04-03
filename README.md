@@ -41,6 +41,7 @@ except ValueError:
 ```
 
 ## Output
+```
 Enter year : 2026
 Enter month : 4
 Enter date : 2
@@ -55,6 +56,7 @@ Mo Tu We Th Fr Sa Su
 
 Selected Date: 2/4/2026
 DAY: *** THURSDAY ***
+```
 
 ## Author
 Ayush Singh
